@@ -1,0 +1,45 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Visual Studio and VS Code local settings
+.vs/
+.vscode/
+
+# Real job-search information
+My_Jobs.csv
+my_jobs.csv
+
+# Generated reports and results
+reports/
+Reports/
+results/
+Results/
+job_filter_results.csv
+results.csv
+
+# Private configuration files
+*-private.json
+private-config*.json
+local-config*.json
+
+# Secrets and environment files
+.env
+.env.*
+*.key
+*.pem
+
+# Windows-generated files
+Thumbs.db
+Desktop.ini
+
+# Temporary and backup files
+*.tmp
+*.bak
+*~
