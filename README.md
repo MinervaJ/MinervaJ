@@ -14,8 +14,9 @@ operations.
 
 ## Projects
 
-Projects will be added here after they are completed, tested, documented,
-and sanitized for public viewing.
+## Projects
+
+- [Accio Money](https://github.com/MinervaJ/Accio-Money)
 
 ## Professional Boundaries
 
